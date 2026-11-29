@@ -1,7 +1,28 @@
 {
-  "updated": "2026-11-29T02:26:46.062754Z",
+  "updated": "2026-11-29T10:50:42.686456Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 10:38:00 +0000",
+      "ts": 1795948680
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 07:55:00 +0000",
+      "ts": 1795938900
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+      "published": "2026-11-29 06:15:29",
+      "ts": 1795932929
+    },
     {
       "source": "MarketWatch",
       "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
@@ -206,20 +227,6 @@
       "ts": 1795791437
     },
     {
-      "source": "CoinTelegraph",
-      "title": "What was Coinbase worth while Nasdaq was closed?",
-      "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 27 Nov 2026 14:40:54 +0000",
-      "ts": 1795790454
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-      "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 27 Nov 2026 13:44:00 +0000",
-      "ts": 1795787040
-    },
-    {
       "source": "CoinDesk",
       "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
       "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-firms-on-tariff-risks-aussie-hits-11month-low-5049767",
       "published": "2026-11-25 21:18:43",
       "ts": 1795641523
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "SimpleSwap Marks One Year Inside the ELLIPAL App as Swaps Grow Fivefold",
-      "link": "https://www.investing.com/news/cryptocurrency-news/simpleswap-marks-one-year-inside-the-ellipal-app-as-swaps-grow-fivefold-5051230",
-      "published": "2026-11-25 16:34:12",
-      "ts": 1795624452
     }
   ]
 }
