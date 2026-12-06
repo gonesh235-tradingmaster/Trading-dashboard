@@ -1,13 +1,76 @@
 {
-  "updated": "2026-12-06T03:25:10.981795Z",
-  "count": 40,
+  "updated": "2026-12-06T12:22:22.180245Z",
+  "count": 50,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+      "published": "Sun, 06 Dec 2026 12:00:00 GMT",
+      "ts": 1796558400
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 10:40:00 +0000",
+      "ts": 1796553600
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
+      "published": "2026-12-06 10:26:53",
+      "ts": 1796552813
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
+      "link": "https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528",
+      "published": "2026-12-06 07:45:55",
+      "ts": 1796543155
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "ts": 1796542800
+    },
     {
       "source": "Investing Crypto",
       "title": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
       "published": "2026-12-05 22:40:58",
       "ts": 1796510458
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 22:00:00 GMT",
+      "ts": 1796508000
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 20:00:00 GMT",
+      "ts": 1796500800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 19:00:00 GMT",
+      "ts": 1796497200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 18:00:00 GMT",
+      "ts": 1796493600
     },
     {
       "source": "CoinDesk",
@@ -17,11 +80,32 @@
       "ts": 1796493360
     },
     {
+      "source": "MarketWatch",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 16:30:00 GMT",
+      "ts": 1796488200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 16:16:00 GMT",
+      "ts": 1796487360
+    },
+    {
       "source": "CoinDesk",
       "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
       "published": "Sat, 05 Dec 2026 16:10:48 +0000",
       "ts": 1796487048
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 16:01:00 GMT",
+      "ts": 1796486460
     },
     {
       "source": "CoinTelegraph",
@@ -43,6 +127,20 @@
       "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Sat, 05 Dec 2026 14:23:00 +0000",
       "ts": 1796480580
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 13:31:00 GMT",
+      "ts": 1796477460
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 13:30:00 GMT",
+      "ts": 1796477400
     },
     {
       "source": "Investing Forex",
@@ -197,34 +295,6 @@
       "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 04 Dec 2026 20:39:45 +0000",
       "ts": 1796416785
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 20:15:03 +0000",
-      "ts": 1796415303
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "XRP Falls 10% In Bearish Trade",
-      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-bearish-trade-5067917",
-      "published": "2026-12-04 20:05:04",
-      "ts": 1796414704
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Token Terminal to acquire Artemis’ crypto data business",
-      "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 19:52:10 +0000",
-      "ts": 1796413930
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Apertum Announces Tether Gold and Payment Initiatives as $APTM Rallies Over 10%",
-      "link": "https://www.investing.com/news/cryptocurrency-news/apertum-announces-tether-gold-and-payment-initiatives-as-aptm-rallies-over-10-5067826",
-      "published": "2026-12-04 18:09:02",
-      "ts": 1796407742
     },
     {
       "source": "Investing Forex",
