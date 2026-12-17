@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-17T01:30:19.036536Z",
+  "updated": "2026-12-17T07:46:09.161115Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 06:00:00 +0000",
+      "ts": 1797487200
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "published": "Thu, 17 Dec 2026 05:19:56 +0000",
+      "ts": 1797484796
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 17 Dec 2026 05:14:29 +0000",
+      "ts": 1797484469
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Dollar steadies near 21-mth high as ECB, BOE rate hikes loom",
+      "link": "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601",
+      "published": "2026-12-17 04:44:16",
+      "ts": 1797482656
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin recovers to above $45k with c.bank meetings in focus",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+      "published": "2026-12-17 03:46:26",
+      "ts": 1797479186
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Thu, 17 Dec 2026 01:30:00 GMT",
+      "ts": 1797471000
+    },
     {
       "source": "MarketWatch",
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -59,13 +101,6 @@
       "ts": 1797460754
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 22:18:37 +0000",
-      "ts": 1797459517
-    },
-    {
       "source": "MarketWatch",
       "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
       "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
@@ -92,13 +127,6 @@
       "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Wed, 16 Dec 2026 21:19:53 +0000",
       "ts": 1797455993
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "Wed, 16 Dec 2026 21:15:00 GMT",
-      "ts": 1797455700
     },
     {
       "source": "CoinDesk",
@@ -227,13 +255,6 @@
       "ts": 1797427291
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 16 Dec 2026 13:15:00 +0000",
-      "ts": 1797426900
-    },
-    {
       "source": "CoinDesk",
       "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
       "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
@@ -246,13 +267,6 @@
       "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
       "published": "Wed, 16 Dec 2026 13:00:00 +0000",
       "ts": 1797426000
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "published": "Wed, 16 Dec 2026 12:21:44 +0000",
-      "ts": 1797423704
     },
     {
       "source": "Investing Crypto",
@@ -325,13 +339,6 @@
       "ts": 1797331488
     },
     {
-      "source": "Investing Forex",
-      "title": "Citi sees further yen strength against the Australian dollar",
-      "link": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896",
-      "published": "2026-12-15 10:19:48",
-      "ts": 1797329988
-    },
-    {
       "source": "Investing Crypto",
       "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
       "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-50000-preipo-trading-competition-5086267",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
       "published": "2026-12-14 22:35:33",
       "ts": 1797287733
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
-      "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster-5085746",
-      "published": "2026-12-14 18:37:26",
-      "ts": 1797273446
     }
   ]
 }
