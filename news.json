@@ -1,13 +1,97 @@
 {
-  "updated": "2026-12-18T15:20:22.408644Z",
+  "updated": "2026-12-18T19:56:09.949954Z",
   "count": 50,
   "items": [
     {
+      "source": "CoinDesk",
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "published": "Fri, 18 Dec 2026 19:09:13 +0000",
+      "ts": 1797620953
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "published": "Fri, 18 Dec 2026 19:02:37 +0000",
+      "ts": 1797620557
+    },
+    {
       "source": "MarketWatch",
-      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-      "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 15:17:00 GMT",
-      "ts": 1797607020
+      "title": "Warren Buffett’s will is full of information — but is it too much information?",
+      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 18:37:00 GMT",
+      "ts": 1797619020
+    },
+    {
+      "source": "MarketWatch",
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 18:25:00 GMT",
+      "ts": 1797618300
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 18:24:00 GMT",
+      "ts": 1797618240
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 18:18:00 GMT",
+      "ts": 1797617880
+    },
+    {
+      "source": "MarketWatch",
+      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 18:14:00 GMT",
+      "ts": 1797617640
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 18:00:00 GMT",
+      "ts": 1797616800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 17:51:00 GMT",
+      "ts": 1797616260
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 17:44:00 GMT",
+      "ts": 1797615840
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 17:40:44 +0000",
+      "ts": 1797615644
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 17:15:00 GMT",
+      "ts": 1797614100
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 16:56:00 GMT",
+      "ts": 1797612960
     },
     {
       "source": "Investing Crypto",
@@ -15,20 +99,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
       "published": "2026-12-18 15:01:28",
       "ts": 1797606088
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 15:00:00 GMT",
-      "ts": 1797606000
-    },
-    {
-      "source": "MarketWatch",
-      "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-      "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 15:00:00 GMT",
-      "ts": 1797606000
     },
     {
       "source": "CoinTelegraph",
@@ -45,60 +115,11 @@
       "ts": 1797604531
     },
     {
-      "source": "MarketWatch",
-      "title": "Micron’s days of blowout earnings forecasts may be in the past",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 14:32:00 GMT",
-      "ts": 1797604320
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 14:15:00 GMT",
-      "ts": 1797603300
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 14:04:00 GMT",
-      "ts": 1797602640
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 14:03:00 GMT",
-      "ts": 1797602580
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-      "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 13:57:00 GMT",
-      "ts": 1797602220
-    },
-    {
       "source": "CoinTelegraph",
       "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
       "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 18 Dec 2026 13:51:47 +0000",
       "ts": 1797601907
-    },
-    {
-      "source": "MarketWatch",
-      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 13:33:00 GMT",
-      "ts": 1797600780
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-      "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 13:14:00 GMT",
-      "ts": 1797599640
     },
     {
       "source": "CoinDesk",
@@ -178,13 +199,6 @@
       "ts": 1797558314
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 00:18:02 +0000",
-      "ts": 1797553082
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
@@ -255,13 +269,6 @@
       "ts": 1797523898
     },
     {
-      "source": "CoinDesk",
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "published": "Thu, 17 Dec 2026 16:09:17 +0000",
-      "ts": 1797523757
-    },
-    {
       "source": "Investing Crypto",
       "title": "Cardano Climbs 10% As Investors Gain Confidence",
       "link": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-as-investors-gain-confidence-5093007",
@@ -295,13 +302,6 @@
       "link": "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916",
       "published": "2026-12-17 14:26:04",
       "ts": 1797517564
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "published": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "ts": 1797512400
     },
     {
       "source": "Investing Crypto",
