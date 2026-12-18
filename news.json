@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-18T02:18:15.316075Z",
+  "updated": "2026-12-18T08:36:55.544273Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "published": "Fri, 18 Dec 2026 07:52:10 +0000",
+      "ts": 1797580330
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 07:24:15 +0000",
+      "ts": 1797578655
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Asia FX: Yen extends rebound after BOJ hike as dollar retreats from 21-month high",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+      "published": "2026-12-18 06:49:03",
+      "ts": 1797576543
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 06:00:00 +0000",
+      "ts": 1797573600
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "published": "Fri, 18 Dec 2026 05:30:56 +0000",
+      "ts": 1797571856
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 18 Dec 2026 04:43:46 +0000",
+      "ts": 1797569026
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
+      "published": "2026-12-18 02:53:52",
+      "ts": 1797562432
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 02:46:00 GMT",
+      "ts": 1797561960
+    },
     {
       "source": "CoinTelegraph",
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
@@ -15,13 +71,6 @@
       "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "published": "Fri, 18 Dec 2026 01:45:00 GMT",
       "ts": 1797558300
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 01:08:00 GMT",
-      "ts": 1797556080
     },
     {
       "source": "MarketWatch",
@@ -94,13 +143,6 @@
       "ts": 1797544833
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 21:59:21 +0000",
-      "ts": 1797544761
-    },
-    {
       "source": "CoinDesk",
       "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
       "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
@@ -171,25 +213,11 @@
       "ts": 1797530400
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 17:35:38 +0000",
-      "ts": 1797528938
-    },
-    {
       "source": "Investing Crypto",
       "title": "ALKN Admitted to Trading on Bitfinex Securities El Salvador",
       "link": "https://www.investing.com/news/cryptocurrency-news/alkn-admitted-to-trading-on-bitfinex-securities-el-salvador-5093224",
       "published": "2026-12-17 17:27:26",
       "ts": 1797528446
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 17:12:06 +0000",
-      "ts": 1797527526
     },
     {
       "source": "Investing Crypto",
@@ -290,20 +318,6 @@
       "ts": 1797500545
     },
     {
-      "source": "CoinDesk",
-      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "published": "Thu, 17 Dec 2026 09:38:54 +0000",
-      "ts": 1797500334
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Major privacy coin debuts quantum defenses on its mainnet",
-      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-      "published": "Thu, 17 Dec 2026 05:19:56 +0000",
-      "ts": 1797484796
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
@@ -332,25 +346,11 @@
       "ts": 1797448937
     },
     {
-      "source": "Investing Crypto",
-      "title": "Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-analysis-key-support-levels-and-downside-targets-amid-ongoing-decline-93CH-5090134",
-      "published": "2026-12-16 13:42:54",
-      "ts": 1797428574
-    },
-    {
       "source": "Investing Forex",
       "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
       "link": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301",
       "published": "2026-12-16 13:21:31",
       "ts": 1797427291
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Citi sees NZD/JPY falling below ¥80 in coming months",
-      "link": "https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423",
-      "published": "2026-12-16 10:35:22",
-      "ts": 1797417322
     }
   ]
 }
