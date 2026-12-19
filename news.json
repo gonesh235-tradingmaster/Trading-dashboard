@@ -1,20 +1,62 @@
 {
-  "updated": "2026-12-19T14:27:29.450799Z",
+  "updated": "2026-12-19T18:41:28.838061Z",
   "count": 49,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 15:30:00 GMT",
+      "ts": 1797694200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 15:13:00 GMT",
+      "ts": 1797693180
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "ts": 1797692400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 15:00:00 GMT",
+      "ts": 1797692400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 15:00:00 GMT",
+      "ts": 1797692400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 15:00:00 GMT",
+      "ts": 1797692400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 14:30:00 GMT",
+      "ts": 1797690600
+    },
     {
       "source": "MarketWatch",
       "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
       "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
       "published": "Sat, 19 Dec 2026 14:00:00 GMT",
       "ts": 1797688800
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 13:45:00 GMT",
-      "ts": 1797687900
     },
     {
       "source": "MarketWatch",
@@ -46,24 +88,10 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "published": "Sat, 19 Dec 2026 12:39:00 +0000",
       "ts": 1797683940
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
-      "link": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 12:30:00 GMT",
-      "ts": 1797683400
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
-      "published": "2026-12-19 05:56:06",
-      "ts": 1797659766
     },
     {
       "source": "Investing Crypto",
@@ -73,32 +101,11 @@
       "ts": 1797645904
     },
     {
-      "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 00:15:00 GMT",
-      "ts": 1797639300
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 23:45:00 GMT",
-      "ts": 1797637500
-    },
-    {
       "source": "CoinDesk",
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
       "published": "Fri, 18 Dec 2026 23:42:28 +0000",
       "ts": 1797637348
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 23:12:00 GMT",
-      "ts": 1797635520
     },
     {
       "source": "Investing Crypto",
@@ -113,13 +120,6 @@
       "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 18 Dec 2026 22:05:48 +0000",
       "ts": 1797631548
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 22:01:00 GMT",
-      "ts": 1797631260
     },
     {
       "source": "CoinTelegraph",
@@ -255,13 +255,6 @@
       "ts": 1797544833
     },
     {
-      "source": "CoinDesk",
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "published": "Thu, 17 Dec 2026 21:47:02 +0000",
-      "ts": 1797544022
-    },
-    {
       "source": "Investing Forex",
       "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
       "link": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
@@ -316,6 +309,13 @@
       "link": "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916",
       "published": "2026-12-17 14:26:04",
       "ts": 1797517564
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Claireline 2026 Stablecoin Year End Report Finds Supply Fell 7% While Each USDC Dollar Moved About 190 Times",
+      "link": "https://www.investing.com/news/cryptocurrency-news/claireline-2026-stablecoin-year-end-report-finds-supply-fell-7-while-each-usdc-dollar-moved-about-190-times-5092177",
+      "published": "2026-12-17 11:19:05",
+      "ts": 1797506345
     },
     {
       "source": "Investing Forex",
