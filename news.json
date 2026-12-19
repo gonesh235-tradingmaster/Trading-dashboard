@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-19T08:22:02.932353Z",
+  "updated": "2026-12-19T14:27:29.450799Z",
   "count": 49,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 14:00:00 GMT",
+      "ts": 1797688800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 13:45:00 GMT",
+      "ts": 1797687900
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 13:31:00 GMT",
+      "ts": 1797687060
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+      "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 13:20:00 GMT",
+      "ts": 1797686400
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "ts": 1797685200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "ts": 1797685200
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published": "Sat, 19 Dec 2026 12:39:00 +0000",
+      "ts": 1797683940
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+      "link": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 12:30:00 GMT",
+      "ts": 1797683400
+    },
     {
       "source": "Investing Crypto",
       "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
@@ -36,13 +92,6 @@
       "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
       "published": "Fri, 18 Dec 2026 23:42:28 +0000",
       "ts": 1797637348
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 23:32:00 GMT",
-      "ts": 1797636720
     },
     {
       "source": "MarketWatch",
@@ -87,20 +136,6 @@
       "ts": 1797631008
     },
     {
-      "source": "MarketWatch",
-      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 21:47:00 GMT",
-      "ts": 1797630420
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 21:37:00 GMT",
-      "ts": 1797629820
-    },
-    {
       "source": "CoinTelegraph",
       "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
       "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -120,13 +155,6 @@
       "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 18 Dec 2026 20:49:01 +0000",
       "ts": 1797626941
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 20:47:00 GMT",
-      "ts": 1797626820
     },
     {
       "source": "CoinTelegraph",
@@ -155,20 +183,6 @@
       "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
       "published": "Fri, 18 Dec 2026 19:02:37 +0000",
       "ts": 1797620557
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Warren Buffett’s will is full of information — but is it too much information?",
-      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 18:37:00 GMT",
-      "ts": 1797619020
-    },
-    {
-      "source": "MarketWatch",
-      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 18:25:00 GMT",
-      "ts": 1797618300
     },
     {
       "source": "CoinTelegraph",
@@ -248,25 +262,11 @@
       "ts": 1797544022
     },
     {
-      "source": "CoinDesk",
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "published": "Thu, 17 Dec 2026 20:44:33 +0000",
-      "ts": 1797540273
-    },
-    {
       "source": "Investing Forex",
       "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
       "link": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
       "published": "2026-12-17 19:49:18",
       "ts": 1797536958
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "published": "Thu, 17 Dec 2026 18:00:00 +0000",
-      "ts": 1797530400
     },
     {
       "source": "Investing Crypto",
