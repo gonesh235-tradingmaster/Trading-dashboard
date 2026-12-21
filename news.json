@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-20T23:03:35.943383Z",
+  "updated": "2026-12-21T02:01:32.152795Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 01:32:03 +0000",
+      "ts": 1797816723
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "published": "Mon, 21 Dec 2026 00:22:02 +0000",
+      "ts": 1797812522
+    },
     {
       "source": "CoinDesk",
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -213,13 +227,6 @@
       "ts": 1797628162
     },
     {
-      "source": "CoinTelegraph",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 20:49:01 +0000",
-      "ts": 1797626941
-    },
-    {
       "source": "Investing Forex",
       "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
       "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545",
@@ -253,13 +260,6 @@
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "published": "Fri, 18 Dec 2026 10:37:46 +0000",
       "ts": 1797590266
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "published": "Fri, 18 Dec 2026 07:52:10 +0000",
-      "ts": 1797580330
     },
     {
       "source": "Investing Crypto",
