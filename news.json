@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-21T02:01:32.152795Z",
+  "updated": "2026-12-21T08:52:13.264078Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "published": "Mon, 21 Dec 2026 08:45:08 +0000",
+      "ts": 1797842708
+    },
+    {
+      "source": "MarketWatch",
+      "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+      "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 08:26:00 GMT",
+      "ts": 1797841560
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Asian currencies mixed as won leads gains; dollar firms",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
+      "published": "2026-12-21 08:12:48",
+      "ts": 1797840768
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+      "published": "2026-12-21 07:01:52",
+      "ts": 1797836512
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 06:00:00 +0000",
+      "ts": 1797832800
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "published": "Mon, 21 Dec 2026 05:56:45 +0000",
+      "ts": 1797832605
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "published": "Mon, 21 Dec 2026 05:34:26 +0000",
+      "ts": 1797831266
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "published": "Mon, 21 Dec 2026 05:16:41 +0000",
+      "ts": 1797830201
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 04:30:00 GMT",
+      "ts": 1797827400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 04:15:00 GMT",
+      "ts": 1797826500
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 03:52:03 +0000",
+      "ts": 1797825123
+    },
     {
       "source": "CoinTelegraph",
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -29,20 +106,6 @@
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Sun, 20 Dec 2026 19:00:00 +0000",
       "ts": 1797793200
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 17:05:00 GMT",
-      "ts": 1797786300
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 16:45:00 GMT",
-      "ts": 1797785100
     },
     {
       "source": "MarketWatch",
@@ -78,13 +141,6 @@
       "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
       "published": "Sun, 20 Dec 2026 13:00:00 GMT",
       "ts": 1797771600
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 12:15:00 +0000",
-      "ts": 1797768900
     },
     {
       "source": "CoinTelegraph",
@@ -150,13 +206,6 @@
       "ts": 1797710400
     },
     {
-      "source": "MarketWatch",
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 19:31:00 GMT",
-      "ts": 1797708660
-    },
-    {
       "source": "CoinDesk",
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -220,46 +269,11 @@
       "ts": 1797629481
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:09:22 +0000",
-      "ts": 1797628162
-    },
-    {
       "source": "Investing Forex",
       "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
       "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545",
       "published": "2026-12-18 20:18:14",
       "ts": 1797625094
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "published": "Fri, 18 Dec 2026 19:09:13 +0000",
-      "ts": 1797620953
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "published": "Fri, 18 Dec 2026 19:02:37 +0000",
-      "ts": 1797620557
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "published": "Fri, 18 Dec 2026 12:22:40 +0000",
-      "ts": 1797596560
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "published": "Fri, 18 Dec 2026 10:37:46 +0000",
-      "ts": 1797590266
     },
     {
       "source": "Investing Crypto",
@@ -304,13 +318,6 @@
       "ts": 1797526625
     },
     {
-      "source": "Investing Crypto",
-      "title": "Cardano Climbs 10% As Investors Gain Confidence",
-      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-as-investors-gain-confidence-5093007",
-      "published": "2026-12-17 15:01:57",
-      "ts": 1797519717
-    },
-    {
       "source": "Investing Forex",
       "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
       "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
       "published": "2026-12-16 19:53:48",
       "ts": 1797450828
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
-      "link": "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780",
-      "published": "2026-12-16 19:22:17",
-      "ts": 1797448937
     }
   ]
 }
