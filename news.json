@@ -1,41 +1,223 @@
 {
-  "updated": "2026-12-21T08:52:13.264078Z",
+  "updated": "2026-12-21T18:37:57.409804Z",
   "count": 50,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:32:00 GMT",
+      "ts": 1797877920
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 18:26:41 +0000",
+      "ts": 1797877601
+    },
+    {
+      "source": "MarketWatch",
+      "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+      "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:16:00 GMT",
+      "ts": 1797876960
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:15:00 GMT",
+      "ts": 1797876900
+    },
+    {
+      "source": "MarketWatch",
+      "title": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
+      "link": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:03:00 GMT",
+      "ts": 1797876180
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 18:02:00 GMT",
+      "ts": 1797876120
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 17:45:00 GMT",
+      "ts": 1797875100
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 17:42:56 +0000",
+      "ts": 1797874976
+    },
+    {
+      "source": "MarketWatch",
+      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 17:39:00 GMT",
+      "ts": 1797874740
+    },
+    {
+      "source": "MarketWatch",
+      "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
+      "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 17:32:00 GMT",
+      "ts": 1797874320
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 17:30:00 GMT",
+      "ts": 1797874200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "published": "Mon, 21 Dec 2026 17:21:00 GMT",
+      "ts": 1797873660
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 16:48:15 +0000",
+      "ts": 1797871695
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "published": "Mon, 21 Dec 2026 16:45:59 +0000",
+      "ts": 1797871559
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin slides below $45k as ETF outflows, security fears weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+      "published": "2026-12-21 14:55:43",
+      "ts": 1797864943
+    },
+    {
+      "source": "Investing Forex",
+      "title": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
+      "published": "2026-12-21 14:10:05",
+      "ts": 1797862205
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 14:08:40 +0000",
+      "ts": 1797862120
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "published": "Mon, 21 Dec 2026 13:59:30 +0000",
+      "ts": 1797861570
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 13:51:00 +0000",
+      "ts": 1797861060
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
+      "link": "https://www.investing.com/news/cryptocurrency-news/ricchezza-coin-ricz-announces-global-trading-debut-on-biconomy-with-privacy-and-encrypted-wallet-messaging-5098316",
+      "published": "2026-12-21 13:41:00",
+      "ts": 1797860460
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 13:28:07 +0000",
+      "ts": 1797859687
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 12:53:55 +0000",
+      "ts": 1797857635
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "published": "Mon, 21 Dec 2026 12:49:28 +0000",
+      "ts": 1797857368
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 12:14:52 +0000",
+      "ts": 1797855292
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+      "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "published": "Mon, 21 Dec 2026 12:02:08 +0000",
+      "ts": 1797854528
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Sterling today: Pound edges up as dollar eases into holiday week",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738",
+      "published": "2026-12-21 10:42:09",
+      "ts": 1797849729
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 10:32:11 +0000",
+      "ts": 1797849131
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 10:22:30 +0000",
+      "ts": 1797848550
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "published": "Mon, 21 Dec 2026 10:02:30 +0000",
+      "ts": 1797847350
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "published": "Mon, 21 Dec 2026 09:18:10 +0000",
+      "ts": 1797844690
+    },
     {
       "source": "CoinDesk",
       "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
       "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
       "published": "Mon, 21 Dec 2026 08:45:08 +0000",
       "ts": 1797842708
-    },
-    {
-      "source": "MarketWatch",
-      "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-      "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-      "published": "Mon, 21 Dec 2026 08:26:00 GMT",
-      "ts": 1797841560
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Asian currencies mixed as won leads gains; dollar firms",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
-      "published": "2026-12-21 08:12:48",
-      "ts": 1797840768
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
-      "published": "2026-12-21 07:01:52",
-      "ts": 1797836512
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 06:00:00 +0000",
-      "ts": 1797832800
     },
     {
       "source": "CoinDesk",
@@ -59,111 +241,6 @@
       "ts": 1797830201
     },
     {
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Mon, 21 Dec 2026 04:30:00 GMT",
-      "ts": 1797827400
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "Mon, 21 Dec 2026 04:15:00 GMT",
-      "ts": 1797826500
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 03:52:03 +0000",
-      "ts": 1797825123
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 21 Dec 2026 01:32:03 +0000",
-      "ts": 1797816723
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-      "published": "Mon, 21 Dec 2026 00:22:02 +0000",
-      "ts": 1797812522
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "published": "Sun, 20 Dec 2026 22:21:27 +0000",
-      "ts": 1797805287
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 19:00:00 +0000",
-      "ts": 1797793200
-    },
-    {
-      "source": "MarketWatch",
-      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 15:01:00 GMT",
-      "ts": 1797778860
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 14:59:00 GMT",
-      "ts": 1797778740
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "How the fight against financial crime is helping criminals",
-      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 14:00:00 +0000",
-      "ts": 1797775200
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 14:00:00 GMT",
-      "ts": 1797775200
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-      "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-      "published": "Sun, 20 Dec 2026 13:00:00 GMT",
-      "ts": 1797771600
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 11:53:00 +0000",
-      "ts": 1797767580
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 09:05:00 +0000",
-      "ts": 1797757500
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 20 Dec 2026 07:43:00 +0000",
-      "ts": 1797752580
-    },
-    {
       "source": "Investing Crypto",
       "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
       "link": "https://www.investing.com/news/cryptocurrency-news/citi-weighs-bitcoins-fouryear-cycle-historical-pattern-or-predictive-tool-5096897",
@@ -178,53 +255,11 @@
       "ts": 1797745681
     },
     {
-      "source": "MarketWatch",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 23:00:00 GMT",
-      "ts": 1797721200
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
       "published": "2026-12-19 22:57:07",
       "ts": 1797721027
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "ts": 1797717600
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "published": "Sat, 19 Dec 2026 20:00:00 GMT",
-      "ts": 1797710400
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "published": "Sat, 19 Dec 2026 15:00:00 +0000",
-      "ts": 1797692400
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "ts": 1797685200
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "published": "Sat, 19 Dec 2026 12:39:00 +0000",
-      "ts": 1797683940
     },
     {
       "source": "Investing Crypto",
@@ -234,13 +269,6 @@
       "ts": 1797645904
     },
     {
-      "source": "CoinDesk",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "published": "Fri, 18 Dec 2026 23:42:28 +0000",
-      "ts": 1797637348
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
@@ -248,25 +276,11 @@
       "ts": 1797633271
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 22:05:48 +0000",
-      "ts": 1797631548
-    },
-    {
       "source": "Investing Forex",
       "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
       "published": "2026-12-18 21:56:48",
       "ts": 1797631008
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:31:21 +0000",
-      "ts": 1797629481
     },
     {
       "source": "Investing Forex",
@@ -311,13 +325,6 @@
       "ts": 1797527220
     },
     {
-      "source": "Investing Crypto",
-      "title": "Arbitron Opens Cross-Venue Arbitrage Desk to Retail Accounts",
-      "link": "https://www.investing.com/news/cryptocurrency-news/arbitron-opens-crossvenue-arbitrage-desk-to-retail-accounts-5093157",
-      "published": "2026-12-17 16:57:05",
-      "ts": 1797526625
-    },
-    {
       "source": "Investing Forex",
       "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
       "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
       "published": "2026-12-16 20:49:22",
       "ts": 1797454162
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
-      "link": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
-      "published": "2026-12-16 19:53:48",
-      "ts": 1797450828
     }
   ]
 }
