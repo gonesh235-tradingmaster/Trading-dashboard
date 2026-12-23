@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-23T01:08:20.513665Z",
+  "updated": "2026-12-23T07:14:02.491530Z",
   "count": 50,
   "items": [
+    {
+      "source": "Investing Forex",
+      "title": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
+      "link": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
+      "published": "2026-12-23 06:49:20",
+      "ts": 1798008560
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "published": "Wed, 23 Dec 2026 06:43:02 +0000",
+      "ts": 1798008182
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "published": "Wed, 23 Dec 2026 06:02:31 +0000",
+      "ts": 1798005751
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 05:57:22 +0000",
+      "ts": 1798005442
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "published": "Wed, 23 Dec 2026 05:21:39 +0000",
+      "ts": 1798003299
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Asian FX mostly steady as dollar holds near 21-month high ahead of U.S. inflation",
+      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+      "published": "2026-12-23 04:33:49",
+      "ts": 1798000429
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 04:07:23 +0000",
+      "ts": 1797998843
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+      "published": "2026-12-23 03:18:09",
+      "ts": 1797995889
+    },
     {
       "source": "MarketWatch",
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -46,7 +102,7 @@
     },
     {
       "source": "CoinTelegraph",
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Tue, 22 Dec 2026 23:02:28 +0000",
       "ts": 1797980548
@@ -64,13 +120,6 @@
       "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "published": "Tue, 22 Dec 2026 22:45:00 GMT",
       "ts": 1797979500
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 22:41:22 +0000",
-      "ts": 1797979282
     },
     {
       "source": "Investing Crypto",
@@ -213,13 +262,6 @@
       "ts": 1797946969
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 13:32:19 +0000",
-      "ts": 1797946339
-    },
-    {
       "source": "Investing Crypto",
       "title": "GPT-Powered Bitrue AI Bot Celebrates GPT-Ada Launch with Special Rewards for Crypto Traders",
       "link": "https://www.investing.com/news/cryptocurrency-news/gptpowered-bitrue-ai-bot-celebrates-gptada-launch-with-special-rewards-for-crypto-traders-5100254",
@@ -262,32 +304,11 @@
       "ts": 1797935049
     },
     {
-      "source": "CoinDesk",
-      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-      "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-      "published": "Tue, 22 Dec 2026 09:32:09 +0000",
-      "ts": 1797931929
-    },
-    {
       "source": "Investing Forex",
       "title": "Bank of America flags a potential rebound in the EUR/USD",
       "link": "https://www.investing.com/news/forex-news/bank-of-america-flags-a-potential-rebound-in-the-eurusd-93CH-5099768",
       "published": "2026-12-22 09:20:35",
       "ts": 1797931235
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-      "published": "Tue, 22 Dec 2026 08:10:47 +0000",
-      "ts": 1797927047
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-      "published": "Tue, 22 Dec 2026 07:55:26 +0000",
-      "ts": 1797926126
     },
     {
       "source": "Investing Crypto",
@@ -330,27 +351,6 @@
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738",
       "published": "2026-12-21 10:42:09",
       "ts": 1797849729
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
-      "link": "https://www.investing.com/news/cryptocurrency-news/citi-weighs-bitcoins-fouryear-cycle-historical-pattern-or-predictive-tool-5096897",
-      "published": "2026-12-20 07:37:50",
-      "ts": 1797752270
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
-      "published": "2026-12-18 21:56:48",
-      "ts": 1797631008
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
-      "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545",
-      "published": "2026-12-18 20:18:14",
-      "ts": 1797625094
     }
   ]
 }
