@@ -1,7 +1,112 @@
 {
-  "updated": "2026-12-24T14:38:34.150380Z",
+  "updated": "2026-12-24T20:15:46.468999Z",
   "count": 50,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 20:00:00 GMT",
+      "ts": 1798142400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 19:30:00 GMT",
+      "ts": 1798140600
+    },
+    {
+      "source": "MarketWatch",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 19:08:00 GMT",
+      "ts": 1798139280
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 19:00:00 GMT",
+      "ts": 1798138800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 18:33:00 GMT",
+      "ts": 1798137180
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 18:24:00 GMT",
+      "ts": 1798136640
+    },
+    {
+      "source": "MarketWatch",
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 18:08:00 GMT",
+      "ts": 1798135680
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "ts": 1798135200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 18:00:00 GMT",
+      "ts": 1798135200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 17:59:00 GMT",
+      "ts": 1798135140
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 17:53:00 GMT",
+      "ts": 1798134780
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 17:31:54 +0000",
+      "ts": 1798133514
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 16:26:00 +0000",
+      "ts": 1798129560
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
+      "link": "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966",
+      "published": "2026-12-24 16:20:09",
+      "ts": 1798129209
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin jumps to $49.5k as quantum-security optimism supports crypto",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
+      "published": "2026-12-24 15:17:11",
+      "ts": 1798125431
+    },
     {
       "source": "Investing Forex",
       "title": "RBI sells net $23.8B in forex market in October",
@@ -24,60 +129,11 @@
       "ts": 1798118263
     },
     {
-      "source": "MarketWatch",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT",
-      "ts": 1798118100
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT",
-      "ts": 1798118100
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT",
-      "ts": 1798118100
-    },
-    {
       "source": "Investing Forex",
       "title": "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
       "link": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
       "published": "2026-12-24 13:14:44",
       "ts": 1798118084
-    },
-    {
-      "source": "MarketWatch",
-      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-      "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 13:05:00 GMT",
-      "ts": 1798117500
-    },
-    {
-      "source": "MarketWatch",
-      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-      "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:55:00 GMT",
-      "ts": 1798116900
-    },
-    {
-      "source": "MarketWatch",
-      "title": "You could have over $400 in unused perks hiding in your subscriptions",
-      "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:48:00 GMT",
-      "ts": 1798116480
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:46:00 GMT",
-      "ts": 1798116360
     },
     {
       "source": "Investing Crypto",
@@ -87,39 +143,11 @@
       "ts": 1798116010
     },
     {
-      "source": "Investing Crypto",
-      "title": "Bitcoin rises back above $48,000 as quantum-security optimism supports crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-      "published": "2026-12-24 12:34:24",
-      "ts": 1798115664
-    },
-    {
       "source": "CoinTelegraph",
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
       "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Thu, 24 Dec 2026 12:24:16 +0000",
       "ts": 1798115056
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:15:00 GMT",
-      "ts": 1798114500
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
-      "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:06:00 GMT",
-      "ts": 1798113960
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
-      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "published": "Thu, 24 Dec 2026 12:05:00 GMT",
-      "ts": 1798113900
     },
     {
       "source": "CoinTelegraph",
@@ -192,13 +220,6 @@
       "ts": 1798075706
     },
     {
-      "source": "CoinTelegraph",
-      "title": "5 unsettling ways AI could change privacy forever",
-      "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 00:20:48 +0000",
-      "ts": 1798071648
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
@@ -225,20 +246,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
       "published": "2026-12-23 20:41:15",
       "ts": 1798058475
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 19:00:13 +0000",
-      "ts": 1798052413
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 18:08:28 +0000",
-      "ts": 1798049308
     },
     {
       "source": "Investing Forex",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284",
       "published": "2026-12-22 22:12:25",
       "ts": 1797977545
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
-      "published": "2026-12-22 20:15:50",
-      "ts": 1797970550
     }
   ]
 }
