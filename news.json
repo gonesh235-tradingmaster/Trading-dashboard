@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-25T00:32:00.791239Z",
+  "updated": "2026-12-25T06:59:25.058708Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "published": "Fri, 25 Dec 2026 06:45:19 +0000",
+      "ts": 1798181119
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+      "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "published": "Fri, 25 Dec 2026 06:12:21 +0000",
+      "ts": 1798179141
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "ts": 1798178400
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "6 of the biggest crypto security questions this year",
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 01:49:00 +0000",
+      "ts": 1798163340
+    },
     {
       "source": "Investing Forex",
       "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
@@ -122,13 +150,6 @@
       "ts": 1798119179
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 13:25:01 +0000",
-      "ts": 1798118701
-    },
-    {
       "source": "CoinDesk",
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
@@ -211,13 +232,6 @@
       "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Thu, 24 Dec 2026 02:53:07 +0000",
       "ts": 1798080787
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 01:28:26 +0000",
-      "ts": 1798075706
     },
     {
       "source": "Investing Crypto",
@@ -316,20 +330,6 @@
       "link": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
       "published": "2026-12-23 06:49:20",
       "ts": 1798008560
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "published": "Wed, 23 Dec 2026 06:43:02 +0000",
-      "ts": 1798008182
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "published": "Wed, 23 Dec 2026 06:02:31 +0000",
-      "ts": 1798005751
     },
     {
       "source": "Investing Crypto",
