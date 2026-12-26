@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-26T05:35:35.320399Z",
+  "updated": "2026-12-26T11:56:36.001243Z",
   "count": 50,
   "items": [
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "published": "2026-12-26 08:31:00",
+      "ts": 1798273860
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+      "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
+      "published": "2026-12-26 07:33:52",
+      "ts": 1798270432
+    },
     {
       "source": "CoinDesk",
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
       "published": "Sat, 26 Dec 2026 02:00:00 +0000",
       "ts": 1798250400
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "published": "2026-12-26 00:04:43",
-      "ts": 1798243483
     },
     {
       "source": "CoinTelegraph",
@@ -337,13 +344,6 @@
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060",
       "published": "2026-12-23 10:01:16",
       "ts": 1798020076
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
-      "link": "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
-      "published": "2026-12-23 06:49:20",
-      "ts": 1798008560
     },
     {
       "source": "Investing Crypto",
