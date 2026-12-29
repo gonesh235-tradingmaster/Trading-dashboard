@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-28T20:58:37.267895Z",
+  "updated": "2026-12-29T03:33:54.148103Z",
   "count": 50,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 02:39:00 GMT",
+      "ts": 1798511940
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 01:30:00 GMT",
+      "ts": 1798507800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 01:15:00 GMT",
+      "ts": 1798506900
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+      "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+      "published": "2026-12-29 01:06:19",
+      "ts": 1798506379
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 00:50:00 GMT",
+      "ts": 1798505400
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 29 Dec 2026 00:20:45 +0000",
+      "ts": 1798503645
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+      "published": "2026-12-28 22:27:51",
+      "ts": 1798496871
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
+      "published": "2026-12-28 22:17:21",
+      "ts": 1798496241
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 21:59:07 +0000",
+      "ts": 1798495147
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "ts": 1798492485
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 20:59:00 GMT",
+      "ts": 1798491540
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "ts": 1798491372
+    },
     {
       "source": "MarketWatch",
       "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
@@ -46,13 +130,6 @@
     },
     {
       "source": "MarketWatch",
-      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 19:00:00 GMT",
-      "ts": 1798484400
-    },
-    {
-      "source": "MarketWatch",
       "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
       "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
       "published": "Mon, 28 Dec 2026 18:13:00 GMT",
@@ -66,46 +143,11 @@
       "ts": 1798479900
     },
     {
-      "source": "MarketWatch",
-      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 17:06:00 GMT",
-      "ts": 1798477560
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The retirement cost families aren’t talking about",
-      "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 16:55:00 GMT",
-      "ts": 1798476900
-    },
-    {
       "source": "CoinTelegraph",
       "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Mon, 28 Dec 2026 16:43:29 +0000",
       "ts": 1798476209
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 15:58:00 GMT",
-      "ts": 1798473480
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Markets face two new threats as a wild year draws to a close",
-      "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 15:39:00 GMT",
-      "ts": 1798472340
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
-      "published": "2026-12-28 14:52:13",
-      "ts": 1798469533
     },
     {
       "source": "CoinTelegraph",
@@ -123,45 +165,10 @@
     },
     {
       "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 13:30:05 +0000",
-      "ts": 1798464605
-    },
-    {
-      "source": "CoinTelegraph",
       "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
       "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Mon, 28 Dec 2026 13:02:24 +0000",
       "ts": 1798462944
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-      "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 12:16:09 +0000",
-      "ts": 1798460169
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Can crypto self-custody survive the next decade?",
-      "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 12:00:00 +0000",
-      "ts": 1798459200
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-      "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 28 Dec 2026 11:56:31 +0000",
-      "ts": 1798458991
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
-      "published": "2026-12-28 11:27:09",
-      "ts": 1798457229
     },
     {
       "source": "Investing Crypto",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
       "published": "2026-12-23 20:41:15",
       "ts": 1798058475
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Latin American currencies mixed as inflation pressures persist",
-      "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
-      "published": "2026-12-23 16:03:48",
-      "ts": 1798041828
     }
   ]
 }
