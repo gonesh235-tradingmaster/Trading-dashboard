@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-31T01:57:19.828501Z",
+  "updated": "2026-12-31T09:05:13.711239Z",
   "count": 50,
   "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 08:38:29 +0000",
+      "ts": 1798706309
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
+      "published": "2026-12-31 08:37:10",
+      "ts": 1798706230
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Reaction to US imposing import tariffs on refined copper",
+      "link": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+      "published": "2026-12-31 08:25:01",
+      "ts": 1798705501
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Trump imposes 15% import duty on refined copper from January 1",
+      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "published": "2026-12-31 08:18:24",
+      "ts": 1798705104
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+      "published": "2026-12-31 07:32:23",
+      "ts": 1798702343
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "published": "Thu, 31 Dec 2026 07:29:15 +0000",
+      "ts": 1798702155
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 06:00:00 +0000",
+      "ts": 1798696800
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 05:09:07 +0000",
+      "ts": 1798693747
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 05:01:00 GMT",
+      "ts": 1798693260
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "published": "Thu, 31 Dec 2026 04:39:51 +0000",
+      "ts": 1798691991
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 02:15:00 GMT",
+      "ts": 1798683300
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 31 Dec 2026 02:14:05 +0000",
+      "ts": 1798683245
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 02:00:00 GMT",
+      "ts": 1798682400
+    },
     {
       "source": "MarketWatch",
       "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
@@ -18,7 +109,7 @@
     },
     {
       "source": "CoinTelegraph",
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
       "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Wed, 30 Dec 2026 23:26:58 +0000",
       "ts": 1798673218
@@ -36,13 +127,6 @@
       "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
       "published": "Wed, 30 Dec 2026 22:42:00 GMT",
       "ts": 1798670520
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 22:19:54 +0000",
-      "ts": 1798669194
     },
     {
       "source": "CoinTelegraph",
@@ -115,20 +199,6 @@
       "ts": 1798660800
     },
     {
-      "source": "MarketWatch",
-      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 19:42:00 GMT",
-      "ts": 1798659720
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 19:41:00 GMT",
-      "ts": 1798659660
-    },
-    {
       "source": "CoinTelegraph",
       "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -141,13 +211,6 @@
       "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
       "published": "Wed, 30 Dec 2026 19:32:04 +0000",
       "ts": 1798659124
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 19:30:00 GMT",
-      "ts": 1798659000
     },
     {
       "source": "Investing Forex",
@@ -164,32 +227,11 @@
       "ts": 1798657785
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 18:25:50 +0000",
-      "ts": 1798655150
-    },
-    {
       "source": "CoinDesk",
       "title": "New York says new stablecoin regime meets GENIUS Act standards",
       "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
       "published": "Wed, 30 Dec 2026 16:47:55 +0000",
       "ts": 1798649275
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 16:21:32 +0000",
-      "ts": 1798647692
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 15:59:01 +0000",
-      "ts": 1798646341
     },
     {
       "source": "CoinDesk",
@@ -248,20 +290,6 @@
       "ts": 1798625747
     },
     {
-      "source": "CoinDesk",
-      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
-      "published": "Wed, 30 Dec 2026 10:14:59 +0000",
-      "ts": 1798625699
-    },
-    {
-      "source": "CoinDesk",
-      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-      "published": "Wed, 30 Dec 2026 09:18:02 +0000",
-      "ts": 1798622282
-    },
-    {
       "source": "Investing Crypto",
       "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
       "link": "https://www.investing.com/news/cryptocurrency-news/changer-stablecoin-wallet-launches-industryfirst-wallet-score-for-all-users-after-15m-global-installations-5107037",
@@ -304,25 +332,11 @@
       "ts": 1798550567
     },
     {
-      "source": "Investing Forex",
-      "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
-      "published": "2026-12-29 10:34:10",
-      "ts": 1798540450
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
       "published": "2026-12-28 22:27:51",
       "ts": 1798496871
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
-      "published": "2026-12-28 22:17:21",
-      "ts": 1798496241
     },
     {
       "source": "Investing Crypto",
@@ -337,20 +351,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
       "published": "2026-12-28 10:01:04",
       "ts": 1798452064
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Yen briefly hits 5-month low after BOJ policy signals",
-      "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
-      "published": "2026-12-28 02:21:22",
-      "ts": 1798424482
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-      "published": "2026-12-27 10:39:20",
-      "ts": 1798367960
     }
   ]
 }
