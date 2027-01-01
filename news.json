@@ -1,13 +1,20 @@
 {
-  "updated": "2027-01-01T03:15:50.473296Z",
+  "updated": "2027-01-01T11:38:37.170198Z",
   "count": 50,
   "items": [
     {
       "source": "MarketWatch",
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:45:00 GMT",
-      "ts": 1798760700
+      "published": "Fri, 01 Jan 2027 11:30:00 GMT",
+      "ts": 1798803000
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "published": "2027-01-01 08:52:26",
+      "ts": 1798793546
     },
     {
       "source": "MarketWatch",
@@ -344,13 +351,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bybit-reinforces-support-for-vip-clients-with-extended-tier-protection-5104379",
       "published": "2026-12-28 11:19:22",
       "ts": 1798456762
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Coinbase stock dips premarket after Christmas Day cyberattack",
-      "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
-      "published": "2026-12-28 10:01:04",
-      "ts": 1798452064
     }
   ]
 }
