@@ -1,18 +1,25 @@
 {
-  "updated": "2027-01-01T19:02:28.687678Z",
+  "updated": "2027-01-02T00:42:10.209424Z",
   "count": 50,
   "items": [
     {
-      "source": "MarketWatch",
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
-      "ts": 1798826640
+      "source": "Investing Crypto",
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "published": "2027-01-01 22:47:16",
+      "ts": 1798843636
     },
     {
       "source": "MarketWatch",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 20:30:00 GMT",
+      "ts": 1798835400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
       "published": "Fri, 01 Jan 2027 18:04:00 GMT",
       "ts": 1798826640
     },
@@ -134,13 +141,6 @@
       "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 01 Jan 2027 11:43:13 +0000",
       "ts": 1798803793
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 08:52:26",
-      "ts": 1798793546
     },
     {
       "source": "Investing Crypto",
