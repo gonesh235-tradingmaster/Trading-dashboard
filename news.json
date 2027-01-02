@@ -1,13 +1,27 @@
 {
-  "updated": "2027-01-02T00:42:10.209424Z",
+  "updated": "2027-01-02T07:12:40.869311Z",
   "count": 50,
   "items": [
     {
       "source": "Investing Crypto",
-      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 22:47:16",
-      "ts": 1798843636
+      "published": "2027-01-02 05:52:37",
+      "ts": 1798869157
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "ts": 1798856760
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "published": "Sat, 02 Jan 2027 02:25:08 +0000",
+      "ts": 1798856708
     },
     {
       "source": "MarketWatch",
@@ -99,13 +113,6 @@
       "link": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
       "published": "Fri, 01 Jan 2027 15:46:53 +0000",
       "ts": 1798818413
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 15:45:00 GMT",
-      "ts": 1798818300
     },
     {
       "source": "CoinTelegraph",
@@ -302,13 +309,6 @@
       "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
       "published": "2026-12-30 19:19:17",
       "ts": 1798658357
-    },
-    {
-      "source": "CoinDesk",
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "published": "Wed, 30 Dec 2026 16:47:55 +0000",
-      "ts": 1798649275
     },
     {
       "source": "Investing Forex",
